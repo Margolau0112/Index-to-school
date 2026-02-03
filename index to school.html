@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+                <style></style>
+            </head>
+            <body>
+                
+
+
+    <meta charset="UTF-8">
+    <title>My 1st Mini Test 第一個小測試網站</title>
+
+
+
+    <h3>今日適合返學指數</h3>
+    Q1 你琴晚有冇瞓夠8個鐘？<br>
+    <input type="radio" name="Q1" id="ans1">Of course
+    <input type="radio" name="Q1" id="ans2">我盡咗力啦
+    <input type="radio" name="Q1" id="ans3">瞓覺？咩嚟㗎
+    <button onclick="question1()">Submit</button>
+    <p id="results1"></p>
+    
+    Q2 未來7日有冇assignment要交？<br>
+    <input type="radio" name="Q2" id="ans4">有呀！
+    <input type="radio" name="Q2" id="ans5">冇呀
+    <input type="radio" name="Q2" id="ans6">有都唔做
+    <button onclick="question2()">Submit</button>
+    <p id="results2"></p>
+
+    Q3 咁你今日想唔想返學？<br>
+    <input type="radio" name="Q3" id="ans7">想！
+    <input type="radio" name="Q3" id="ans8">唔想
+    <input type="radio" name="Q3" id="ans9">are you kidding?
+    <button onclick="question3()">Submit</button>
+    <p id="results3">Good,good, good!</p>
+
+
+
+                <script>function question1() {
+    var ans1 = document.getElementById("ans1");
+    var ans2 = document.getElementById("ans2");
+    var ans3 = document.getElementById("ans3");
+
+    if(ans1.checked){
+        document.getElementById("results1").innerHTML = "<center>咁仲返咩學呀，go to enjoy你精神清醒嘅一日啦 <img src = 'https://i1.sndcdn.com/artworks-000465555993-v9x7rg-t500x500.jpg'></center>";
+
+    }else if(ans2.checked || ans3.checked){
+        document.getElementById("results1").innerText = "返咩學啊，瞓啦。";
+    }
+}
+
+function question2() {
+    var ans4 = document.getElementById("ans4");
+    var ans5 = document.getElementById("ans5");
+    var ans6 = document.getElementById("ans6");
+
+    if(ans4.checked){
+        document.getElementById("results2").innerHTML = "咁更加唔應該返學啦！做assignment啦！！";
+
+    }else if(ans5.checked || ans6.checked){
+        document.getElementById("results2").innerText = "返咩學啊，瞓啦。";
+    }
+}
+
+function question3() {
+    var ans7 = document.getElementById("ans7");
+    var ans8 = document.getElementById("ans8");
+    var ans9 = document.getElementById("ans9");
+
+    if(ans7.checked){
+        document.getElementById("results3").innerHTML = "我唔信";
+
+    }else if(ans8.checked || ans9.checked){
+        document.getElementById("results3").innerText = "Good,good, good!";
+    }
+}</script>
+            
+        
+    </body>
